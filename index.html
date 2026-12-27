@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VICE EMPIRE: download</title>
+<title>VICE EMPIRE | Download the game</title>
 <meta name="description" content="Download VICE EMPIRE for Windows, Mac and Linux.">
 <link rel="icon" href="icon.png">
 <style>
@@ -46,39 +46,55 @@ h2{font:400 clamp(32px,4vw,52px)/1.05 Title,sans-serif;margin-bottom:32px}
 footer{padding-block:36px 56px;color:var(--dim);font-size:16px}
 @media(max-width:640px){.how{grid-template-columns:1fr}.first{background:linear-gradient(0deg,var(--ink) 18%,rgba(16,14,23,.45) 75%),url(hero.webp) 82% 0/cover}.main{width:100%;justify-content:space-between;font-size:20px;padding:18px 20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+html{scroll-padding-top:32px} .first{align-items:stretch}.first .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-block:24px 54px}.top{display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:clamp(42px,10vh,140px)}.logo{width:84px;margin:0}.top a,.guide{font-size:15px;font-weight:700;text-decoration:none}.top a{border:1px solid #ffffff66;border-radius:32px;padding:10px 19px;background:#100e1788}.top a:hover,.guide:hover{color:var(--mint)}h1{font-size:clamp(64px,8vw,124px);line-height:.87;max-width:none;text-transform:uppercase;letter-spacing:-.025em}h1 span{color:var(--pink)}.lead{color:#f9f6ff;max-width:39ch;text-shadow:0 1px 9px #100e17}.eyebrow{color:var(--mint);font-size:12px;font-weight:700;letter-spacing:.18em;margin-bottom:16px}.get a{position:relative;padding-right:48px;background:#18131ff2;transition:transform .2s,background .2s}.get a:after{content:'↓';position:absolute;right:18px;top:16px}.get a:hover{transform:translateY(-3px)}.get span{font-size:14px}.get a.mine{order:-1}.other{font-size:15px;color:#e5dfec}.guide{display:inline-block;margin-top:16px;color:var(--mint)}#version{font-size:15px}.how p{overflow-wrap:anywhere}.city{display:grid;align-content:end;background-image:linear-gradient(transparent,#100e17ef),url(night.webp);padding-bottom:48px}.city h2{margin-bottom:20px}.city .main{font-size:17px}.wrap.end{padding-block:28px 44px;font-size:14px}.end a{color:var(--mint)}
+@media(max-width:680px){.get{width:100%;display:grid;grid-template-columns:1fr}.get a{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:19px;padding:15px 42px 15px 16px}.get a:after{top:14px}.logo{width:62px}.lead{font-size:17px}.first .wrap{padding-block:16px 34px}.top{margin-bottom:64px}.city{height:320px}.city .main{width:auto}.start{padding-block:52px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}h1{animation:rise .55s ease-out both}@keyframes rise{from{transform:translateY(14px);opacity:0}}}
 </style>
 </head>
 <body>
 <header class="first"><div class="wrap">
-  <img class="logo" src="logo.webp" width="720" height="720" alt="VICE EMPIRE">
-  <h1>Take over San Vice</h1>
+  <div class="top"><img class="logo" src="logo.webp" width="720" height="720" alt="VICE EMPIRE"><a href="https://discord.gg/AnRh7Q29C">Join Discord ↗</a></div>
+  <p class="eyebrow">VICE EMPIRE &nbsp; / &nbsp; EARLY BUILD</p><h1>Take over<br><span>San Vice</span></h1>
   <p class="lead">You start with $500, an old car and a cheap apartment. The rest of the city is up to you.</p>
-  <a id="version" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest">Version 2.2</a>
-  <nav class="get" id="get" aria-label="Download"><a data-system="windows" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Windows.exe">Windows <span>Download, 1.5 GB</span></a><a data-system="mac" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Mac.zip">Mac <span>Download, 1.1 GB</span></a><a data-system="linux" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Linux.AppImage">Linux <span>Download, 1.1 GB</span></a></nav>
-  <p class="other" id="other">Pick the one for your computer.</p>
+  <a id="version" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest">Download the game · v2.2</a>
+  <nav class="get" id="get" aria-label="Download"><a data-system="windows" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Windows.exe">Windows <span>EXE · 1.49 GB</span></a><a data-system="mac" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Mac.zip">Mac <span>ZIP · 1.12 GB</span></a><a data-system="linux" href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/VICE-EMPIRE-Linux.AppImage">Linux <span>AppImage · 1.09 GB</span></a></nav>
+  <p class="other" id="other">Choose your desktop platform.</p><a class="guide" href="#install">Installation guide ↓</a>
 </div></header>
-<main class="wrap start">
+<main id="install" class="wrap start"><p class="eyebrow">GETTING STARTED</p>
   <h2>How to start the game</h2>
   <section class="how" id="windows"><h3>Windows</h3><p>Open <b>VICE-EMPIRE-Windows.exe</b>. Check the publisher before running the file.</p></section>
-  <section class="how" id="mac"><h3>Mac</h3><p>Unzip <b>VICE-EMPIRE-Mac.zip</b> and open the game.</p></section>
+  <section class="how" id="mac"><h3>Mac</h3><p>Double-click <b>VICE-EMPIRE-Mac.zip</b> in Finder. Move the extracted app to Applications, then open it.</p></section>
   <section class="how" id="linux"><h3>Linux</h3><p>Right-click <b>VICE-EMPIRE-Linux.AppImage</b>, open <b>Properties</b> and allow it to run as a program. Then double-click it.</p></section>
-</main>
-<div class="city" role="img" aria-label="A street in San Vice at night"></div>
-<footer class="wrap">Early build. For adults: the game has violence and crime. <a href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/CREDITS.txt">Who made the models, music and sounds</a></footer>
+<p class="other">Download didn’t start? <a href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest">Choose your file under Assets on GitHub ↗</a></p></main>
+<section class="city"><div class="wrap"><p class="eyebrow">VICE EMPIRE COMMUNITY</p><h2>Meet the crew</h2><a class="main" href="https://discord.gg/AnRh7Q29C">Join us on Discord ↗</a></div></section>
+<footer class="wrap end">For adults only · Violence and crime &nbsp; / &nbsp; <a href="https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest/download/CREDITS.txt">Who made the models, music and sounds</a></footer>
 <script>
 fetch('https://api.github.com/repos/tokyodriftgame-dotcom/vice-empire-downloads/releases/latest',{cache:'no-cache'})
   .then(r=>r.ok?r.json():null)
   .then(release=>{
     const tag=release?.tag_name?.match(/^v?(\d+(?:\.\d+){1,3})$/i);
-    if(tag) document.getElementById('version').textContent='Version '+tag[1];
+    if(!tag || !Array.isArray(release.assets)) return;
+    document.getElementById('version').textContent='Download the game · v'+tag[1];
+    for(const button of document.querySelectorAll('#get a')){
+      const file=button.href.split('/').pop();
+      const asset=release.assets.find(a=>a.name===file && a.size>0);
+      const label=button.querySelector('span');
+      if(!asset){button.href=document.getElementById('version').href;label.textContent='View releases';continue}
+      const size=asset.size>=1e9?(asset.size/1e9).toFixed(2)+' GB':Math.ceil(asset.size/1e6)+' MB';
+      label.textContent=label.textContent.split(' · ')[0]+' · '+size;
+      button.href='https://github.com/tokyodriftgame-dotcom/vice-empire-downloads/releases/download/'+tag[0]+'/'+file;
+    }
   }).catch(()=>{ /* Keep the version shipped with the page when offline. */ });
 
-const ua = navigator.userAgent, phone = /Android|iPhone|iPad/.test(ua);
-const mine = /Mac/.test(ua) ? "mac" : /Linux|X11/.test(ua) ? "linux" : "windows";
-if (phone) document.getElementById("other").textContent = "This game runs on a computer, not on a phone.";
-else {
-  document.querySelector(`#get a[data-system="${mine}"]`).classList.add("mine");
-  const row = document.getElementById(mine); row.classList.add("mine"); row.parentNode.insertBefore(row, row.parentNode.querySelector(".how"));
+const ua=navigator.userAgent;
+const mobile=/Android|iPhone|iPad|iPod/i.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1);
+const system=/Windows/.test(ua)?'windows':/Mac/.test(ua)?'mac':/Linux/.test(ua)?'linux':null;
+if(mobile) document.getElementById('other').textContent='Open this page on a Windows, Mac or Linux computer to play.';
+else if(system){
+  const button=document.querySelector('[data-system="'+system+'"]');
+  button.classList.add('mine');
+  document.getElementById('other').textContent='Recommended for this computer · '+button.firstChild.textContent.trim();
+  const row=document.getElementById(system);row.classList.add('mine');row.parentNode.insertBefore(row,row.parentNode.querySelector('.how'));
 }
 </script>
 </body>
